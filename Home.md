@@ -1,5 +1,5 @@
 Welcome to the udacity-basic-blog wiki!
 
 Major features left:
-* [Commenting-Feature](Commenting)
+* [https://github.com/cardvark/udacity-basic-blog/wiki/Commenting-Feature](Commenting)
 * Voting
